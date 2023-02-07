@@ -68,6 +68,9 @@ As you can see, conflicting properties will be replaced by whatever the mod's js
 ## INSERTIVE Behavior
 The main difference between INSERTIVE and SUBSTITUTIVE behavior is that lists will have items *appended* (meaning added or inserted) at the end. This is useful for the tower selection menu JSON files since this can specify you want your custom tower entries to be appended rather than taking the place of an existing entry.
 
+# Testing
+As of version 0.7.0, DevKit.exe now has a RunMerge feature. This will strip and merge the file you specify and display the results in the terminal window output. If you wanted to try merging your modded DartMonkey.tower, for example, you would run `DevKit.exe -r JSON/TowerDefinitions/DartMonkey.tower`.
+
 # Merge Ignore
 Sometimes merging files can cause issues for your mod, and you may find it necessary to fully replace the file for whatever given reason. **This is strongly discouraged and will almost certainly cause your mod to be incompatible with other mods!!! Only do this if you ABSOLUTELY need to!!!** To do this, create a `MergeIgnore.json` file inside of the `Mod/JSON/` folder. Inside, specify a list of paths to files you wish to not have merged or stripped by NKH5.
 
