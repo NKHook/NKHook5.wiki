@@ -1,5 +1,5 @@
 # BTD5 Modding
-Bloons TD 5 (BTD5) has had modding capabilities for years. To understand NKHook5 and the value it can provide, one must first understand BTD5 modding without it. This page is essentially a mini-guide on how BTD5 mods were made in the past, and how NKHook5 improves on it.
+Bloons TD 5 (BTD5) has had modding capabilities for years. To understand NKHook5 and the value it can provide, one must first understand BTD5 modding without it. This page is essentially a mini-guide on how BTD5 mods were made in the past.
 
 ## NewFramework (NFW)
 NewFramework is the name of the game engine created by Ninja Kiwi specifically for BTD games. This engine is seen not only in BTD5, but also Battles1, and Bloons Monkey City. It loads assets in a specific folder structure, while also supporting forms of archive formats that can also load resources. Below is an explanation of each of the folders' purpose.
